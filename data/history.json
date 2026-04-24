@@ -1,0 +1,8 @@
+[
+  {
+    "id": "20260424_215326",
+    "date": "2026-04-24T21:53:26.474329",
+    "status": "error",
+    "error": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"
+  }
+]

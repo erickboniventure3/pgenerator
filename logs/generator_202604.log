@@ -1,0 +1,28 @@
+2026-04-24 21:53:26,470  INFO     ============================================================
+2026-04-24 21:53:26,471  INFO     WISEWORDS post generation started
+2026-04-24 21:53:26,474  INFO     Generating AI quote …
+2026-04-24 21:53:33,562  INFO     HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 21:53:33,564  INFO     Retrying request to /chat/completions in 0.394621 seconds
+2026-04-24 21:53:35,202  INFO     HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 21:53:35,204  INFO     Retrying request to /chat/completions in 0.816402 seconds
+2026-04-24 21:53:37,222  INFO     HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 21:53:37,237  ERROR    Fatal error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "C:\xamppp1\htdocs\pgenerator/python/generator.py", line 79, in run
+    quote_data = generate_quote(config)
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xamppp1\htdocs\pgenerator\python\quote_generator.py", line 52, in generate_quote
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xamppp1\htdocs\pgenerator\.venv\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xamppp1\htdocs\pgenerator\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1211, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\xamppp1\htdocs\pgenerator\.venv\Lib\site-packages\openai\_base_client.py", line 1314, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xamppp1\htdocs\pgenerator\.venv\Lib\site-packages\openai\_base_client.py", line 1087, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}

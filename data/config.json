@@ -1,0 +1,32 @@
+{
+    "openai": {
+        "api_key": ""
+    },
+    "facebook": {
+        "page_id": "YOUR_FACEBOOK_PAGE_ID",
+        "access_token": "YOUR_FACEBOOK_PAGE_ACCESS_TOKEN"
+    },
+    "instagram": {
+        "user_id": "YOUR_INSTAGRAM_BUSINESS_USER_ID",
+        "access_token": "YOUR_INSTAGRAM_ACCESS_TOKEN"
+    },
+    "schedule": {
+        "time": "09:00",
+        "timezone": "UTC",
+        "enabled": false
+    },
+    "post": {
+        "platforms": [
+            "facebook",
+            "instagram"
+        ],
+        "image_theme": "random",
+        "hashtags": "#MentalHealth #Healing #SelfLove #WISEWORDS #MindfulLiving #InnerPeace #DailyWisdom #Mindfulness #WellBeing #PositiveVibes"
+    },
+    "paths": {
+        "output_dir": "../output/posts",
+        "logs_dir": "../logs",
+        "fonts_dir": "../assets/fonts",
+        "public_url": "http://YOUR_PUBLIC_DOMAIN/pgenerator/output/posts/"
+    }
+}
